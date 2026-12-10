@@ -4,7 +4,8 @@
 <a class="post_preview"  tags="{{post.categories}}" href="{{ post.url }}"> 
 {%- endif -%}
         {%- if post.img -%}
-            <div class="preview" style="background-image: url('/assets/images/posts/{{ post.img }}');"> </div> 
+            {%- assign thumb = post.img | split: "." | first -%}
+            <div class="preview" style="background-image: url('/assets/images/posts/thumbnails/{{ thumb }}.jpg');"> </div> 
         {%- else -%}
             <div class="preview">  </div>
         {%- endif -%}

@@ -4,3 +4,7 @@ _site
 .jekyll-metadata
 vendor
 */.DS_Store
+# post images: originals stay local, only generated ones are pushed (make_post_thumbnails.py)
+assets/images/posts/*
+!assets/images/posts/thumbnails/
+!assets/images/posts/large/

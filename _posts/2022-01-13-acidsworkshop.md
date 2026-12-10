@@ -8,7 +8,7 @@ img: acids_workshop_1.jpg
 preview: "first edition of the AI-oriented electronic music show ACIDS workshop at Cirque Electrique"
 ---
 <div style="font-size: 2.5vw; font-weight: 200; text-align: justify; display: inline-block">
-<img src="/assets/images/posts/acids_workshop_1.jpg" style="width=100%; margin-bottom: 40px;"/><br/>
+<img src="/assets/images/posts/large/acids_workshop_1.jpg" style="width=100%; margin-bottom: 40px;"/><br/>
 <p>
 <emph style="font-weight: 600; display: inline;">ACIDS Workshop Alpha</emph> is the first occurence of the <span style="font-style: italic;">ACIDS Workshop</span> series of concerts, aiming to foster research & creation around collaborative AI music generation. This show is a first of its kind to focus on IA-generated live music, bridging the research done @ IRCAM and improvised / experimental / techno music.  
 </p>
